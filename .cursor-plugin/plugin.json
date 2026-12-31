@@ -1,0 +1,20 @@
+{
+  "name": "fsome",
+  "version": "1.0.0",
+  "description": "Search human-verified B2B contacts, companies, funding rounds, acquisitions and leadership signals from FSOME.",
+  "author": {
+    "name": "FSOME Team",
+    "email": "support@fsome.com"
+  },
+  "homepage": "https://fsome.com/platform/mcp",
+  "repository": "https://github.com/Fsome-com/fsome-mcp",
+  "license": "MIT",
+  "keywords": [
+    "b2b",
+    "contacts",
+    "sales",
+    "enrichment",
+    "funding"
+  ],
+  "logo": "assets/logo.png"
+}

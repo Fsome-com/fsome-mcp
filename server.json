@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Fsome-com/fsome",
+  "title": "FSOME",
+  "description": "Search 48.6M human-verified B2B contacts, 16.4M companies, funding, M&A and leadership signals.",
+  "websiteUrl": "https://fsome.com/platform/mcp",
+  "version": "2.0.0",
+  "repository": {
+    "url": "https://github.com/Fsome-com/fsome-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fsome.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Bearer FSOME API key with the read scope. Clients that support MCP sign-in use OAuth 2.1 instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

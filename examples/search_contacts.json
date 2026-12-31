@@ -1,0 +1,35 @@
+{
+  "tool": "search_contacts",
+  "arguments": {
+    "filters": {
+      "job_titles": [
+        "VP Sales"
+      ],
+      "company_countries": [
+        "United States"
+      ],
+      "has_mobile": true
+    },
+    "limit": 1
+  },
+  "result": {
+    "table": "contacts",
+    "data": [
+      {
+        "id": 2001,
+        "name": "Jane Doe",
+        "job_title": "VP of Sales",
+        "level": "VP",
+        "department": "Sales",
+        "email": "jane@example.com",
+        "mobile": "+1 512 555 0142",
+        "location": "Austin, Texas, United States",
+        "company_id": 1001,
+        "company_name": "Example Robotics Inc.",
+        "company_website": "example.com"
+      }
+    ],
+    "count": 1,
+    "has_more": true
+  }
+}

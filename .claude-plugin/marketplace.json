@@ -1,0 +1,15 @@
+{
+  "name": "fsome",
+  "description": "FSOME plugin for Claude",
+  "owner": {
+    "name": "FSOME Team",
+    "email": "support@fsome.com"
+  },
+  "plugins": [
+    {
+      "name": "fsome",
+      "source": "./",
+      "description": "Search human-verified B2B contacts, companies, funding rounds, acquisitions and leadership signals from FSOME."
+    }
+  ]
+}

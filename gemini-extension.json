@@ -1,0 +1,11 @@
+{
+  "name": "fsome",
+  "version": "1.0.0",
+  "description": "Search human-verified B2B contacts, companies, funding rounds, acquisitions and leadership signals from FSOME.",
+  "mcpServers": {
+    "fsome": {
+      "httpUrl": "https://fsome.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
