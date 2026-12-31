@@ -1,6 +1,6 @@
 # FSOME MCP Server
 
-FSOME gives AI assistants B2B sales data: 48.6M human-verified contacts with work email and mobile, 16.4M+ companies, and daily funding, acquisition, investment, news and leadership signals. The server is remote, so there is nothing to install or run.
+FSOME gives AI agents B2B sales data: 48.6M human-verified contacts with work email and mobile, 16.4M+ companies, and daily funding, acquisition, investment, news and leadership signals. The server is remote, so there is nothing to install or run.
 
 - **Endpoint:** `https://fsome.com/mcp`
 - **Transport:** Streamable HTTP
